@@ -1,5 +1,5 @@
 import { useContext } from "react";
-import AuthContext from "../auth/context/AuthContext";
+import AuthContext from "../features/auth/context/AuthContext";
 import { Navigate } from "react-router-dom";
 
 const PrivateRoutes = ({ children }) => {
@@ -8,7 +8,7 @@ const PrivateRoutes = ({ children }) => {
     if (login) {
         return children;
     } else {
-        return <Navigate to='/dashboard/auth/login'></Navigate>
+        return <Navigate to='/auth/login'></Navigate>
     }
 };
 

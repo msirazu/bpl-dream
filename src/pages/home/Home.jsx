@@ -1,4 +1,5 @@
 import { Helmet } from "react-helmet-async";
+import HeroBanner from "../../components/ui/HeroBanner";
 
 const Home = () => {
     return (
@@ -8,7 +9,7 @@ const Home = () => {
             <meta name="description" content="bpl dream homepage"/>
         </Helmet>
         <div>
-            this is homepage
+            <HeroBanner/>
         </div>
         </>
     );
